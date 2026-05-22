@@ -47,17 +47,17 @@ netflix_clone/
 
 Replace this image with your project screenshot:
 
-```md
+
 ![Home Page](screenshots/homepage.png)
-```
+
 
 ---
 
 ### 🎬 Movie Section
 
-```md
+
 ![Movie Section](screenshots/moviesection.png)
-```
+
 
 ---
 
